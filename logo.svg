@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Cobblemundo logo">
+  <defs>
+    <linearGradient id="pm-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0ABFC"/><stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="pm-left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A855F7"/><stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="pm-right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7E22CE"/><stop offset="1" stop-color="#3B0764"/>
+    </linearGradient>
+    <linearGradient id="pm-gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <defs>
+    <radialGradient id="pm-planet" cx="0.36" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#E879F9"/><stop offset="0.55" stop-color="#A21CAF"/><stop offset="1" stop-color="#701A75"/>
+    </radialGradient>
+  </defs>
+  <polygon points="128,24 216,75 216,177 128,228 40,177 40,75" fill="#1A0B2E" stroke="#1A0B2E" stroke-width="14" stroke-linejoin="round"/>
+  <polygon points="40,75 128,126 128,228 40,177" fill="url(#pm-left)" stroke="url(#pm-left)" stroke-width="2" stroke-linejoin="round"/>
+  <g transform="matrix(88 51 0 102 40 75)" fill="#FFFFFF" fill-opacity="0.1"><rect x="0.0000" y="0.0000" width="0.2500" height="0.2500"/><rect x="0.5000" y="0.2500" width="0.2500" height="0.2500"/><rect x="0.2500" y="0.7500" width="0.2500" height="0.2500"/><rect x="0.7500" y="0.5000" width="0.2500" height="0.2500"/></g>
+  <g transform="matrix(88 51 0 102 40 75)" fill="#1A0B2E" fill-opacity="0.14"><rect x="0.7500" y="0.7500" width="0.2500" height="0.2500"/><rect x="0.0000" y="0.5000" width="0.2500" height="0.2500"/></g>
+  <polygon points="128,126 216,75 216,177 128,228" fill="url(#pm-right)" stroke="url(#pm-right)" stroke-width="2" stroke-linejoin="round"/>
+  <g transform="matrix(88 -51 0 102 128 126)" fill="#FFFFFF" fill-opacity="0.08"><rect x="0.2500" y="0.0000" width="0.2500" height="0.2500"/><rect x="0.7500" y="0.2500" width="0.2500" height="0.2500"/><rect x="0.0000" y="0.5000" width="0.2500" height="0.2500"/><rect x="0.5000" y="0.7500" width="0.2500" height="0.2500"/></g>
+  <g transform="matrix(88 -51 0 102 128 126)" fill="#1A0B2E" fill-opacity="0.16"><rect x="0.5000" y="0.2500" width="0.2500" height="0.2500"/><rect x="0.7500" y="0.7500" width="0.2500" height="0.2500"/></g>
+  <polygon points="128,24 216,75 128,126 40,75" fill="url(#pm-top)" stroke="url(#pm-top)" stroke-width="2" stroke-linejoin="round"/>
+  <g transform="matrix(88 51 -88 51 128 24)" fill="#FFFFFF" fill-opacity="0.3"><rect x="0.0000" y="0.0000" width="0.2500" height="0.2500"/><rect x="0.2500" y="0.0000" width="0.2500" height="0.2500"/><rect x="0.0000" y="0.2500" width="0.2500" height="0.2500"/></g>
+  <polyline points="40,75 128,126 216,75" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="128" y1="126" x2="128" y2="228" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="3"/>
+  <g transform="matrix(88 51 -88 51 128 24)"><ellipse cx="0.5" cy="0.5" rx="0.30" ry="0.30" fill="#1A0B2E" fill-opacity="0.22"/></g>
+  <g transform="rotate(-14 128 70)">
+    <circle cx="128" cy="70" r="38" fill="#F8F5FF"/>
+    <path d="M 90 70 A 38 38 0 0 1 166 70 Z" fill="url(#pm-planet)"/>
+    <path d="M 90 70 H 166" stroke="#1A0B2E" stroke-width="8"/>
+    <circle cx="128" cy="70" r="38" fill="none" stroke="#1A0B2E" stroke-width="6"/>
+    <circle cx="128" cy="70" r="12" fill="#F8F5FF" stroke="#1A0B2E" stroke-width="6"/>
+    <circle cx="128" cy="70" r="4.5" fill="#22D3EE"/>
+    <ellipse cx="112" cy="50" rx="9" ry="5" fill="#FFFFFF" fill-opacity="0.6" transform="rotate(-35 112 50)"/>
+  </g>
+</svg>
