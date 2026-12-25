@@ -1,18 +1,18 @@
 {
-  "version": "1.0.1",
-  "notes": "Cobblemundo 1.0.1",
+  "version": "1.0.2",
+  "notes": "Cobblemundo 1.0.2",
   "windows": {
-    "version": "1.0.1",
-    "url": "https://github.com/Darkson17/cobblemundo-web/releases/download/launcher-1.0.1/Cobblemundo-Setup-1.0.1.exe",
-    "sha256": "e5ebe92680ce0b7229c549809f625486b42d16dac87765ce8701f3108c4adb7b",
-    "size": 25140536,
+    "version": "1.0.2",
+    "url": "https://github.com/Darkson17/cobblemundo-web/releases/download/launcher-1.0.2/Cobblemundo-Setup-1.0.2.exe",
+    "sha256": "fadb9bba0591739c99256b05769cd3113e843a11bec47768312a842c19c12698",
+    "size": 25146680,
     "full_required": true
   },
   "linux": {
-    "version": "1.0.1",
-    "url": "https://github.com/Darkson17/cobblemundo-web/releases/download/launcher-1.0.1/Cobblemundo-linux-x86_64.tar.gz",
-    "sha256": "78006bedc0fcecab4b781f3a10626e1dbe48463f74a9cb5dc3b856e4a489df13",
-    "size": 117318766,
+    "version": "1.0.2",
+    "url": "https://github.com/Darkson17/cobblemundo-web/releases/download/launcher-1.0.2/Cobblemundo-linux-x86_64.tar.gz",
+    "sha256": "76d370409abf54b2b727f906936f746380d3ec2d2041e7925e75576c95fd30eb",
+    "size": 117315882,
     "full_required": true
   }
 }

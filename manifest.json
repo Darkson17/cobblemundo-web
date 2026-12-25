@@ -2,7 +2,7 @@
  "schema": 1,
  "pack": {
   "name": "Cobblemon (grupo)",
-  "version": "2026.12.24-2"
+  "version": "2026.12.24-3"
  },
  "minecraft": "1.21.1",
  "loader": {
@@ -1039,6 +1039,10 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-24",
+   "text": "Launcher 1.0.2: la memoria usa la RAM real de tu PC (hasta 12 GB) y se arregló un cierre inesperado al abrirlo en Linux."
+  },
   {
    "date": "2026-12-24",
    "text": "Más rendimiento: mejor carga del mundo, conexiones más estables, menos memoria y partículas, hojas, cuadros y marcos más ligeros."
