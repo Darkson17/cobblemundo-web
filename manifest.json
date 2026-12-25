@@ -2,7 +2,7 @@
  "schema": 1,
  "pack": {
   "name": "Cobblemon (grupo)",
-  "version": "2026.12.24-1"
+  "version": "2026.12.24-2"
  },
  "minecraft": "1.21.1",
  "loader": {
@@ -46,6 +46,13 @@
    "url": "https://cdn.modrinth.com/data/yWSAtnfH/versions/V1gN58O4/BHMenu-NeoForge-1.21-2.4.4.jar",
    "sha512": "d8809c38ab9f34d4273ff986e279512abdbc9f168802ac7401afb5dade290d1180ffb5d9fa074574357b60b7c8f4e9415fa505fd4ac8b4f02767517fd19b0eb1",
    "size": 163914,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+   "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+   "sha512": "f11583b69e1749893d234f48a3ef29791f87f106b484241f8ef512dc2d93e85234950f93d281b427bcfeb1de7edd5d3122eac3e6de8a64682b45283f510de904",
+   "size": 122050,
    "source": "modrinth"
   },
   {
@@ -140,6 +147,13 @@
    "source": "modrinth"
   },
   {
+   "path": "mods/FastItemFrames-v21.1.6-1.21.1-NeoForge.jar",
+   "url": "https://cdn.modrinth.com/data/FsoeTIV0/versions/gAkkWcSn/FastItemFrames-v21.1.6-1.21.1-NeoForge.jar",
+   "sha512": "3c8a0cf3909ecf63bb6d059ee899fd6a0a326fcd1be3395447da04b4ea2dde8e991b5ae2ebf5dbe6adad8e8be1b04dde152a5ac071cf24adce1ce90608dbfb4d",
+   "size": 98320,
+   "source": "modrinth"
+  },
+  {
    "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
    "sha512": "c115cad7b060373fc597aae08c685e2d56f173b88b792a4a2c229e222f8da293b99865e9553cf716483d3c3d6a18f31c51c5dd55be22d4625ed2c962d7b94fd0",
@@ -165,6 +179,13 @@
    "url": "https://cdn.modrinth.com/data/rmFH8I1v/versions/TFGMCLED/KryptonFoxified-0.1.0%2Bmc1.21.jar",
    "sha512": "57f5252cdb730521fe2b28241b6250c73df3d8954af904661a35ca5ce6915425216e5db46519d0d2db6cd13c4a07bcf47c123b0746647e5173fdd322d681d5ab",
    "size": 189002,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/Ksyxis-1.4.6.jar",
+   "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar",
+   "sha512": "1571cd9b15b6733002dd164beab4ad1022fab2c904414b39db6fb609a41c48cca394f1751e5634ebc555795d9bd9dba48c2c280c152d9e0f570795d47a91c1d5",
+   "size": 23873,
    "source": "modrinth"
   },
   {
@@ -287,6 +308,13 @@
    "source": "modrinth"
   },
   {
+   "path": "mods/cerulean-2.0.0+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/dv57xmf9/versions/Ovz073HV/cerulean-2.0.0%2B1.21.1-neoforge.jar",
+   "sha512": "d5a34321e23d7ac7628a54c7a7886d2b0cee65b95ee85b423e37eaf49ac037ceed3c9e638452bd82c7c890704e044707656161e0bdc4a3a0b774209359740755",
+   "size": 54454,
+   "source": "modrinth"
+  },
+  {
    "path": "mods/cherishedworlds-neoforge-10.1.1+1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/3azQ6p0W/versions/o5lwJaRU/cherishedworlds-neoforge-10.1.1%2B1.21.1.jar",
    "sha512": "b8872d92472417c15ebf91bc9772223653b5d2f5b1f4b9a5d43f4a400cd711204e5a7c07d06721c10d0f527f937e9a8f36684dd986af4a6d6dcc9fda76b3ade7",
@@ -299,6 +327,20 @@
    "sha512": "f3083b01267e7c674c4b42f45a317c93ee7723443cba2051fe5bc593638b533b0fe90699e2101661c934dff458eab693cce4e188533bfe977778c249563a2fa5",
    "size": 15020578,
    "source": "modrinth"
+  },
+  {
+   "path": "mods/chunkactivitytracker-2.0.0+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/BNuR43mM/versions/Iv5iScR1/chunkactivitytracker-2.0.0%2B1.21.1-neoforge.jar",
+   "sha512": "c825e00e06d1a1ae3d0b1af35707ccf5cceadc4e69e9422b53a0f949ae3be818eedb5d7a5748f48ea0546a9c868f5cb99d8c119fa250772044a4727062e93900",
+   "size": 54793,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/chunksending-1.21-4.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/9051/336/chunksending-1.21-4.1.jar",
+   "sha512": "40721b8f814048214dc95685e50f400163c3fc69d5c1f30d644a84493b0b4171819b0d7656d237eb255094f4b35863a29ab0eb27f5f94dbc54ec1806d02d9d10",
+   "size": 27213,
+   "source": "curseforge"
   },
   {
    "path": "mods/citresewn-1.2.2+1.21.jar",
@@ -350,6 +392,13 @@
    "source": "modrinth"
   },
   {
+   "path": "mods/connectivity-1.21.1-7.7.jar",
+   "url": "https://mediafilez.forgecdn.net/files/9008/904/connectivity-1.21.1-7.7.jar",
+   "sha512": "8ce920ff65bc5b648bbd998e0cffb37a0168ac65c018a41c9c2de4d133e52eb67f3c8cffac1e309d3014d0a865b687468ce9ac01e5a1364d8a59a6eb424fbaad",
+   "size": 115891,
+   "source": "curseforge"
+  },
+  {
    "path": "mods/connector-2.0.0-beta.17+1.21.1-full.jar",
    "url": "https://cdn.modrinth.com/data/u58R1TMW/versions/IITF0PRC/connector-2.0.0-beta.17%2B1.21.1-full.jar",
    "sha512": "cb92b662047208792e61191d372d1e255766200406c35769007101f8c578c1018938610c3b90352afd93ec42d7963acf3607e35c50e669df50ac85d7c5529560",
@@ -364,6 +413,13 @@
    "source": "modrinth"
   },
   {
+   "path": "mods/cupboard-1.21.1-4.4.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10414/983/cupboard-1.21.1-4.4.jar",
+   "sha512": "c8a060eb687c99274f7566f029d8f890de01b861e86865d58264c115c9445e688a4e8ddb362e12e6882f35585e6d1c8c195700c688222e0b5a6f35fc1e15a382",
+   "size": 30530,
+   "source": "curseforge"
+  },
+  {
    "path": "mods/decocraft-3.0.11-1.21.1-neoforge.jar",
    "url": "https://cdn.modrinth.com/data/IZJSgKZe/versions/Z8xm2POI/decocraft-3.0.11-1.21.1-neoforge.jar",
    "sha512": "0d7c71592760a95113d38d5d8f4bd7b247ab0e9e0c8b4230ed0f3a9170ba08c70f8b0b17eea9794e8faa46a7c94461a01a72fcc2574eb751aec5540f04f6ffb5",
@@ -375,6 +431,13 @@
    "url": "https://cdn.modrinth.com/data/WEg59z5b/versions/1zt17WsC/defaultoptions-neoforge-1.21.1-21.1.8.jar",
    "sha512": "29f66777068d92b1e149630d569441e5176ac40ec5cb4ee6c63c565aa7d475587a5097f59c433d69a39fd238b64902e2ba742b30c26419de901c86a3300b848e",
    "size": 105507,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/does_it_tick-2.0.2+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/vmg6jaPW/versions/QJLQ5pRI/does_it_tick-2.0.2%2B1.21.1-neoforge.jar",
+   "sha512": "c32709f94efbb2c90d9c8cf60612f97dfa267074b5688f12c5246906a12f5d80fa21c9278a8013a6ab519ae049e2a3bfb7642b8eb73e62ef97735e250c1b0c61",
+   "size": 85481,
    "source": "modrinth"
   },
   {
@@ -469,6 +532,27 @@
    "source": "modrinth"
   },
   {
+   "path": "mods/fast-ip-ping-v1.0.13-mc1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/vf74cTxe/fast-ip-ping-v1.0.13-mc1.21.1-neoforge.jar",
+   "sha512": "1dec7b3d5d6cb424c57c42cd6bf050efcc230c5181949c5535ba36e34a6031421d71c2d44606036a9437d1ade588a7a1ae5011f7f82bb78f39e47f199219810a",
+   "size": 10412,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/fastasyncworldsave-1.21.1-2.7.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10220/664/fastasyncworldsave-1.21.1-2.7.jar",
+   "sha512": "1ae3789014447f70cec82b18d17205c1f03cb18ef9adca70c2cfe46b87bd480875bbb3dfa64472aa385205da6836412f7beabadc30d9ecf8bcf8b47014ce8143",
+   "size": 15178,
+   "source": "curseforge"
+  },
+  {
+   "path": "mods/fastpaintings-1.21-1.3.2-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/z3TzcquW/versions/fkB3FSIm/fastpaintings-1.21-1.3.2-neoforge.jar",
+   "sha512": "84235afc8180b2efb0a285b2ce66adebdf676b08ec4b12d1e7a656a8e353c4bcd945f2d533117eb212b9e6c9e5abea87412a13bf5ef9690b381c753381528ee7",
+   "size": 156590,
+   "source": "modrinth"
+  },
+  {
    "path": "mods/ferritecore-7.0.3-neoforge.jar",
    "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
    "sha512": "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417",
@@ -483,11 +567,25 @@
    "source": "modrinth"
   },
   {
+   "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
+   "sha512": "7ea074ac2bee3471a213ed6e55d3beafded16631ea517ecbc6711324f6af82b697c9d391aaadcefff67eda13d5dcc2bfb5011373c73a7015761060b6d89cf15c",
+   "size": 2392720,
+   "source": "modrinth"
+  },
+  {
    "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
    "sha512": "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33",
    "size": 639024,
    "source": "modrinth"
+  },
+  {
+   "path": "mods/gpumemleakfix-1.21-1.8.jar",
+   "url": "https://mediafilez.forgecdn.net/files/5513/549/gpumemleakfix-1.21-1.8.jar",
+   "sha512": "e7eff86d6daf3028828e61f76022d50c080442a879b386383afcebbc7b67bb524e8afe9eefcc4f0ebb910e7373dff3d8c37980133af2718aa4081fe9967511ba",
+   "size": 6574,
+   "source": "curseforge"
   },
   {
    "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
@@ -602,6 +700,13 @@
    "source": "modrinth"
   },
   {
+   "path": "mods/moonlight-1.21.1-3.9.6-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar",
+   "sha512": "1171fe7c097b62342049a68ab7b02b1d208aeac50617f5aea8adef11ae452cc09f634887014bbccb1cfa7dd2baa4590258cf57598bd53330f2f826f379d74c71",
+   "size": 2394413,
+   "source": "modrinth"
+  },
+  {
    "path": "mods/more-radical-trainers-1.8.1.jar",
    "url": "https://cdn.modrinth.com/data/kXl4B00S/versions/IkRVN81d/more-radical-trainers-1.8.1.jar",
    "sha512": "f5e8ebd3fd8696ef39556b2550c6f23858dfb216653713397c84c885b4289b042f8599c3c46ec935d0b611c559b6ccc846a8803c878e4bf87d4a8b043373c885",
@@ -637,6 +742,20 @@
    "source": "modrinth"
   },
   {
+   "path": "mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+   "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/2C41Q8WX/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+   "sha512": "d0acfaa6ef394fc7d9e677022bda06a6c8be7851ba8860897999775b657b5e10878578fe626505b0c9dbc01d26f559dbb1214aabb081d076824648047094e2e1",
+   "size": 46623,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/particle_core-0.3.3+1.21+neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/2QF4NhZD/particle_core-0.3.3%2B1.21%2Bneoforge.jar",
+   "sha512": "bf14200f4f279c2c5f5a50e09ef561f34463848fde507cb5930e4f4dbfed107697387ce030593be37a14da73cc459b0901928466fb44b2c2a387c584f38ec489",
+   "size": 138375,
+   "source": "modrinth"
+  },
+  {
    "path": "mods/particlerain-4.0.2+1.21.1-neoforge.jar",
    "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/RxfaR4ud/particlerain-4.0.2%2B1.21.1-neoforge.jar",
    "sha512": "dc5fd6224dbd58079d9c82ef318ba2b945e5aa58f3476daea371ca86bb9ce976db5f4893a7093a990c0c1a8ddb7716089b24cced176f30cb253c2696b0cfd5b2",
@@ -658,6 +777,13 @@
    "source": "modrinth"
   },
   {
+   "path": "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
+   "sha512": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484",
+   "size": 1451120,
+   "source": "modrinth"
+  },
+  {
    "path": "mods/rctapi-neoforge-1.21.1-0.16.2-beta.jar",
    "url": "https://cdn.modrinth.com/data/CBfM2yw7/versions/mYGAO3MT/rctapi-neoforge-1.21.1-0.16.2-beta.jar",
    "sha512": "fafb1500420736a2822664c4b851fa987533724f126e9cafaa02278ed0ce7b8750c1543929ed0563eefcf6e9e580e661adf719e7c715eacae216af2c54e85111",
@@ -672,10 +798,31 @@
    "source": "modrinth"
   },
   {
+   "path": "mods/recipeessentials-1.21.1-4.7.jar",
+   "url": "https://mediafilez.forgecdn.net/files/8463/998/recipeessentials-1.21.1-4.7.jar",
+   "sha512": "22bd8484483e9c2f73a001fae2e233eff0847945052b057d67638e8e329203b23e3f271e6207a7128dfe39074eeb33fac1adc16c960ed3745c0a2783b0a9a530",
+   "size": 43983,
+   "source": "curseforge"
+  },
+  {
+   "path": "mods/redirected-2.0.1+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/hhnR8xqU/versions/pXGlNbru/redirected-2.0.1%2B1.21.1-neoforge.jar",
+   "sha512": "1522d9bd8ac7ad0cec85c0adaa85699d8497515b36b2cd1f449166528ecbb807573063983ef994e459216aea8ebe71e18e758a02641ba0182001d322d0b27d65",
+   "size": 154731,
+   "source": "modrinth"
+  },
+  {
    "path": "mods/reeses-sodium-options-neoforge-2.2.4+mc1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/XjF2IkL8/reeses-sodium-options-neoforge-2.2.4%2Bmc1.21.1.jar",
    "sha512": "a99d41a41ca83376c4fa29ed22a99e98288a7e9a4749fbf6d3724b9804b8e66648e267c6851a53d040069fdc2d889f8205cbb444bee10a35be840d13fc9ed477",
    "size": 258894,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+   "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/lSbyRD6v/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+   "sha512": "8e4ccc37732b3f5190e7e98df34dbc1339fe614494fcabf1aeaeab9ad8e5993522964b51be31882000c08c48a6d0096b5458364415bb81f2b2b775a7daf2eb87",
+   "size": 341009,
    "source": "modrinth"
   },
   {
@@ -691,6 +838,13 @@
    "sha512": "805e4566c63d240d9ec01fa0b785e1b6d5be323db9476a041b96cb026e19496f00d5a14d3a94ce999884e44bc5cd7e725ece6f13f7d5952acc274ffb1fc183ab",
    "size": 381204,
    "source": "modrinth"
+  },
+  {
+   "path": "mods/smoothchunk-1.21-4.4.jar",
+   "url": "https://mediafilez.forgecdn.net/files/9255/92/smoothchunk-1.21-4.4.jar",
+   "sha512": "9c22d27b1f7c7098be8b7fea0d88525e7e7673afd1c8c41b22080ffaa40cb3135dc18a48dcd36b4804d93db2c8c87e353c95e1cb0184daa0a8e6dadd8f7d598b",
+   "size": 15747,
+   "source": "curseforge"
   },
   {
    "path": "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
@@ -711,6 +865,20 @@
    "url": "https://cdn.modrinth.com/data/EIa1eiMm/versions/FpMmigWq/sodium-shadowy-path-blocks-neoforge-4.1.0.jar",
    "sha512": "65c8cd1372201384b978bbec3a844e0fd706f9bda851bc5faf8e280a89951ae3b99b7dee2ce2434ec401e97a7cb968b829de264d2603d722faf1e6161e38841a",
    "size": 79200,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/sodium_leaf_culling-2.0.1+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/M25bkObt/versions/QaRFG2QB/sodium_leaf_culling-2.0.1%2B1.21.1-neoforge.jar",
+   "sha512": "b704d5e471a61e8ec35b30cc81f60fd6f11f10e59262104dfd390bbfc6d6e2f2e15d1c77ed3e38f1d93c2de508d754a3b4571def5de8133622fd50fcf0d215c8",
+   "size": 232135,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/sodium_options_api-2.2.0+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/flCfuOlo/sodium_options_api-2.2.0%2B1.21.1-neoforge.jar",
+   "sha512": "b917b6dd8e997c8547eb1226b434665f0ebac6b7dbf0de8d05976fad7cfc8c2c0f5f44e8a294a11f93d8d24f169183811ab62fb486ac44fe27cdf339390b0688",
+   "size": 404902,
    "source": "modrinth"
   },
   {
@@ -749,6 +917,20 @@
    "source": "modrinth"
   },
   {
+   "path": "mods/structure_layout_optimizer-neoforge-1.0.14.jar",
+   "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/aLLYkEeX/structure_layout_optimizer-neoforge-1.0.14.jar",
+   "sha512": "f55c7f7fd20beb6bf6988f8192e328a5599eca236f484f212149aa6671042930ac6781b65d257bcbecfae5e394e1814dbb32f461dbea19c108849ff675e3cb0c",
+   "size": 94978,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/structureessentials-1.21.1-5.2.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10089/600/structureessentials-1.21.1-5.2.jar",
+   "sha512": "1fe31a3e00aa17b90ab14f5781894555afa6ea8c469843aee12f51d216742d8703086b4db10b978ea948c8c796b533ca11e54ad77b2bf277bb8118f314de1e1d",
+   "size": 62568,
+   "source": "curseforge"
+  },
+  {
    "path": "mods/swingthrough-1.0.5+1.21.jar",
    "url": "https://cdn.modrinth.com/data/JyKlunuD/versions/ELQQ49mK/swingthrough-1.0.5%2B1.21.jar",
    "sha512": "57111027f7a8297ad664b54ac13dd60c4b4876cee3cffd2e95b20acec9eb069ba7cc794fa40ffa35093e015a3e094a334e61226336743288d18b3c2e59a97b4b",
@@ -774,6 +956,13 @@
    "url": "https://cdn.modrinth.com/data/AMCbgyVw/versions/dFBz1Le7/tipsmod-neoforge-1.21.1-21.1.3.jar",
    "sha512": "553ba2f75c0d8d2b04b116be186c41e80fce123932cd739feb04eb65cc3ea14592fc5c26a2fe59de25fc7f73b8d0bf5085ce80edc3c7d499b8cf4e7a7e95d1f2",
    "size": 121037,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/txnilib-2.1.0+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/fqFbbxlH/txnilib-2.1.0%2B1.21.1-neoforge.jar",
+   "sha512": "7aaa18856b781e50339fd407795d1b42aa2fa78308bb3db1ad7ffd259cfa2f71564372474cf9d3f07f9697d8b37a174bc838c3054728f57a99f5518dec15c413",
+   "size": 718922,
    "source": "modrinth"
   },
   {
@@ -850,6 +1039,10 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-24",
+   "text": "Más rendimiento: mejor carga del mundo, conexiones más estables, menos memoria y partículas, hojas, cuadros y marcos más ligeros."
+  },
   {
    "date": "2026-12-24",
    "text": "¡Nace el servidor Cobblemon! Más de 1000 Pokémon, megaevoluciones, movimientos Z, teracristalización y Dynamax. Hay gimnasios, entrenadores, incursiones, crianza y legendarios con su propia aventura."
