@@ -2,7 +2,7 @@
  "schema": 1,
  "pack": {
   "name": "Cobblemon (grupo)",
-  "version": "2026.12.24-4"
+  "version": "2026.12.24-5"
  },
  "minecraft": "1.21.1",
  "loader": {
@@ -60,6 +60,13 @@
    "url": "https://cdn.modrinth.com/data/Q2OqKxDG/versions/FjTYILOi/BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar",
    "sha512": "b3deafd146dc3ea6e879fbc92f00de5797319a1aa620fb3b39be64c19271dab2efa07f824cda7139f8c22f2524ea413949357f5469bb6de584d1386de069c6b7",
    "size": 98641,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/BetterGrassify-1.7.0+neoforge.1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/m5T5xmUy/versions/Rt96zVC1/BetterGrassify-1.7.0%2Bneoforge.1.21.1.jar",
+   "sha512": "467629332eb09401b662294c95f2a9058146349ea9dc1147bd65cc434257c15712eae764617e8ae722a99681da97a4c3545c6df8a19cacc2862e372e95b50b42",
+   "size": 155305,
    "source": "modrinth"
   },
   {
@@ -186,6 +193,13 @@
    "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar",
    "sha512": "1571cd9b15b6733002dd164beab4ad1022fab2c904414b39db6fb609a41c48cca394f1751e5634ebc555795d9bd9dba48c2c280c152d9e0f570795d47a91c1d5",
    "size": 23873,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/LeavesBeGone-v21.1.1-1.21.1-NeoForge.jar",
+   "url": "https://cdn.modrinth.com/data/AVq17PqV/versions/kAbmpvF3/LeavesBeGone-v21.1.1-1.21.1-NeoForge.jar",
+   "sha512": "4a9103e5c4e8da84a596c9ef70fa4a6a6ef740798d34bda8a707e5ec3ea12e0bcdc57937090b9eb30e2d5221f4033f530d86a250c8e684654728e23f0483d96d",
+   "size": 55937,
    "source": "modrinth"
   },
   {
@@ -357,6 +371,13 @@
    "source": "modrinth"
   },
   {
+   "path": "mods/clientcrafting-1.21-2.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/7920/161/clientcrafting-1.21-2.1.jar",
+   "sha512": "99a7a64738fe4bb1494783a414c31785364089a1cd77fba9a736cf34e85e0b0a80eacfe41f622a604bf7e8506507d69b07acab3b41240d94286460ecc1826177",
+   "size": 7144,
+   "source": "curseforge"
+  },
+  {
    "path": "mods/cloth-config-15.0.140-neoforge.jar",
    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar",
    "sha512": "aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d",
@@ -431,6 +452,27 @@
    "url": "https://cdn.modrinth.com/data/WEg59z5b/versions/1zt17WsC/defaultoptions-neoforge-1.21.1-21.1.8.jar",
    "sha512": "29f66777068d92b1e149630d569441e5176ac40ec5cb4ee6c63c565aa7d475587a5097f59c433d69a39fd238b64902e2ba742b30c26419de901c86a3300b848e",
    "size": 105507,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/despawntweaks-2.0.0+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/ahQrpeXp/versions/J7diBFQ6/despawntweaks-2.0.0%2B1.21.1-neoforge.jar",
+   "sha512": "56e8fa6fa0cf9dd88dec215a1c81135483ab3de1d489b2c232719087f1ac65e1b8252eb78a049ede900c626f426c11a57f6e1c697cd56f86c08950e9a28dda54",
+   "size": 37078,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/diorama-0.16.0+neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/L56dlAam/diorama-0.16.0%2Bneoforge-1.21.1.jar",
+   "sha512": "4ece29995f0f7617cd62c2ad82c65f49cee4e4d94206d49cb11104600b54b5561812dcb25c7a6ff94e225166d286194e25f2fcdf5e5ea96ec4df786683a6dc8f",
+   "size": 2136272,
+   "source": "modrinth"
+  },
+  {
+   "path": "mods/distraction_free_recipes-2.0.0+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/gbJLUhZP/versions/291Nvkmw/distraction_free_recipes-2.0.0%2B1.21.1-neoforge.jar",
+   "sha512": "0931645670f914b93256cf61c39941fb3096e5a6e9cd03c3192bbccf11d045f092603a3e592b50f1aa14d413a40268fb535ad1470e0c65fa70fd22354b449f29",
+   "size": 53238,
    "source": "modrinth"
   },
   {
@@ -530,6 +572,13 @@
    "sha512": "57ea23ab4424217770025a9447f3990fa39befdb51ac99d7e6bcde4bf7d926b125ceed824f38e7cf504e389bc0d30edb3a7592b47d4763516c9cb0ef4ab2a9c3",
    "size": 25922080,
    "source": "modrinth"
+  },
+  {
+   "path": "mods/farsight-1.21.1-5.8.jar",
+   "url": "https://mediafilez.forgecdn.net/files/9364/832/farsight-1.21.1-5.8.jar",
+   "sha512": "03f7a183f158366f022721f0e48311b566cbe6d2a39ca2bf84b4dcd0b069a0b5e9c2f08c164f1b3e5935871abed52e67b4b5b85ae1b4526be28fa979a32f942c",
+   "size": 31165,
+   "source": "curseforge"
   },
   {
    "path": "mods/fast-ip-ping-v1.0.13-mc1.21.1-neoforge.jar",
@@ -677,6 +726,13 @@
    "sha512": "3bd96b851a65fa95d92d051851e6a7a415927f718fcb05f0dfb5983eb3ca54edfb842ea85f1497e1b3510b5884181b8f9c6080d2b15642ceadac695011c00ec1",
    "size": 36096,
    "source": "modrinth"
+  },
+  {
+   "path": "mods/memorysettings-1.21-6.0.jar",
+   "url": "https://mediafilez.forgecdn.net/files/7934/534/memorysettings-1.21-6.0.jar",
+   "sha512": "84e8afc8ac253678cac4bae061470e79617dbec9c853ec9385508eaf000901bcb84d0d5ec4ab3eefdaaf9e8ad641da5ecb7c96a7eb59813f75c94c5702e87ab9",
+   "size": 22329,
+   "source": "curseforge"
   },
   {
    "path": "mods/mezz_config-1.21.1-neoforge-0.6.9-standalone.jar",
@@ -868,6 +924,13 @@
    "source": "modrinth"
   },
   {
+   "path": "mods/sodium_extras-2.0.2+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/vqqx0QiE/versions/HbKECkBC/sodium_extras-2.0.2%2B1.21.1-neoforge.jar",
+   "sha512": "13658e2094042c8c188ff1ec322d4bc82b99c7f09942a55325d00c5d3222c37cf687d8ca08373a00434485b3c9e00b527344b77629a47759dbf7aa3d8a48fb70",
+   "size": 259923,
+   "source": "modrinth"
+  },
+  {
    "path": "mods/sodium_leaf_culling-2.0.1+1.21.1-neoforge.jar",
    "url": "https://cdn.modrinth.com/data/M25bkObt/versions/QaRFG2QB/sodium_leaf_culling-2.0.1%2B1.21.1-neoforge.jar",
    "sha512": "b704d5e471a61e8ec35b30cc81f60fd6f11f10e59262104dfd390bbfc6d6e2f2e15d1c77ed3e38f1d93c2de508d754a3b4571def5de8133622fd50fcf0d215c8",
@@ -980,20 +1043,6 @@
    "source": "modrinth"
   },
   {
-   "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
-   "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar",
-   "sha512": "d56b93ddb921285624b491d6a85aba23748bec9974867399c881c257eb25a746df92a735473adf3a6875e0928a56ff78245d5238eb9207b0e45c3fec20c896dc",
-   "size": 2186351,
-   "source": "modrinth"
-  },
-  {
-   "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
-   "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
-   "sha512": "4d2d78bc85afa002f682ef344b7284cf1baa4903cc5a11cd1d7bd260ac63952580ae717bab47079540ead633cdd5d8e4fdf230dc99a68bcb7a269500e7dada13",
-   "size": 1427078,
-   "source": "modrinth"
-  },
-  {
    "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
    "sha512": "583de19b927ce8050c2b7d5e60b75accc69e325e5aac85c27994c82a9dec2e4e078343fa1d4c3a10d4bd7e0e524e0b3b246a18cf03db01e363a1e6f865adcf48",
@@ -1025,20 +1074,28 @@
  "extras": [
   {
    "url": "extras/config.zip",
-   "sha512": "429bde26d5d31eb6d15026ea874d8ae51316b2796f2a11d25163f96b1b4b4fd3cb078e0eeb5bd95fc33e911d0af169773f2b7ea9559c12e2058e4e3d29282ccf",
-   "size": 9227179,
+   "sha512": "5e4544c6e47a49dbe81727204a21d8ba2d201ffd24c770269a8620d3e35c72032bca7ec6c673c80b1dc4ec7dec027eca69e304bc437a914b45d93f8ca33e3170",
+   "size": 9216662,
    "dest": ".",
    "mode": "always"
   },
   {
    "url": "extras/options-base.zip",
-   "sha512": "1b14a3d86104d15a774c68917b1185bb5e7a9bcd87db70061b5d5d5793c44df7f2bc91b0bbb7dc4d0820bed0a2bdfe94e85d6cfd5b9de17a0bc17455c4fa1a6a",
-   "size": 13665,
+   "sha512": "ba43f212a360d4b23b70af6ea0381ce12ea135a4689391f7ad79355557d9ba072f2e6296b68ba93e15f07cf6a2e9b02de9ed91aa00c31347032916c263863fc7",
+   "size": 13993,
    "dest": ".",
    "mode": "first_install"
   }
  ],
  "news": [
+  {
+   "date": "2026-12-24",
+   "text": "Más FPS: perfiles gráficos nuevos, sombras más ligeras, pantalla completa y tarjeta gráfica dedicada en portátiles, y más mods de optimización."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Mapa nuevo: Diorama, el mismo de Panamundo. N abre el mapa, B crea un punto y U muestra la lista. Lo que exploran tus amigos también aparece en tu mapa."
+  },
   {
    "date": "2026-12-24",
    "text": "Launcher 1.0.3: ya no se cae al abrirse solo tras instalar o actualizar en Windows, y puedes darle al juego toda la memoria de tu PC."
